@@ -13,29 +13,29 @@ public class Employee {
  
 	@Id
 	@GeneratedValue(strategy=GenerationType.IDENTITY)
-	private int id;
+	private long id;
 	
-	@Column(name="EmployeeCode")
-	private String EmployeeCode;
+	@Column(name="employeecode")
+	private String employeecode;
 	
-	@Column(name="firstName")
-	private String FirstName;
+	@Column(name="firstname")
+	private String firstname;
 	
-	@Column(name="LastName")
-	private String LastName;
+	@Column(name="lastname")
+	private String lastname;
 	
 	@Column(unique=true)
 //	@unique=("true")
-	private String Email;
+	private String email;
 	
-	@Column(name="Department")
-	private String Department;
+	@Column(name="department")
+	private String department;
 	
-	@Column(name="Designation")
-	private String Designation;
+	@Column(name="designation")
+	private String designation;
 	
 	@Column(name="Salary")
-	private double Salary;
+	private double salary;
 	
 	@Column(name="date_of_join")
 	private String doj;
